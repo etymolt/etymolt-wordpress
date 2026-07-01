@@ -1,0 +1,30 @@
+/**
+ * Etymolt Brand Check — admin styles.
+ * Loaded on Settings + Tools screens only.
+ */
+
+.etymolt-bc-wrap .etymolt-bc-form {
+	max-width: 720px;
+	margin-top: 12px;
+}
+
+.etymolt-bc-wrap .etymolt-bc-code {
+	display: inline-block;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px 10px;
+	font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas,
+		"Liberation Mono", "Courier New", monospace;
+	font-size: 13px;
+	color: #1d2327;
+}
+
+.etymolt-bc-wrap .etymolt-bc-tool-result {
+	max-width: 720px;
+	margin-top: 8px;
+}
+
+.etymolt-bc-wrap h2 {
+	margin-top: 28px;
+}

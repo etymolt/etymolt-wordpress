@@ -1,0 +1,255 @@
+/**
+ * Etymolt Brand Check — verdict card styles.
+ *
+ * Loaded on the frontend and in the block editor.
+ * All classes are prefixed etymolt-bc- to avoid theme collisions.
+ */
+
+.etymolt-bc-card {
+	--etymolt-bc-radius: 12px;
+	--etymolt-bc-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.05);
+	--etymolt-bc-border: #e2e8f0;
+	--etymolt-bc-fg: #0f172a;
+	--etymolt-bc-fg-muted: #475569;
+	--etymolt-bc-bg: #ffffff;
+
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+		Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+	color: var(--etymolt-bc-fg);
+	background: var(--etymolt-bc-bg);
+	border: 1px solid var(--etymolt-bc-border);
+	border-radius: var(--etymolt-bc-radius);
+	box-shadow: var(--etymolt-bc-shadow);
+	padding: 20px 22px;
+	max-width: 640px;
+	margin: 20px 0;
+	line-height: 1.5;
+}
+
+.etymolt-bc-card__header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin-bottom: 16px;
+}
+
+.etymolt-bc-card__badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	line-height: 1.4;
+}
+
+.etymolt-bc-badge-proceed {
+	background: #dcfce7;
+	color: #14532d;
+	border: 1px solid #86efac;
+}
+
+.etymolt-bc-badge-strategic {
+	background: #fef3c7;
+	color: #713f12;
+	border: 1px solid #fcd34d;
+}
+
+.etymolt-bc-badge-abandon {
+	background: #fee2e2;
+	color: #7f1d1d;
+	border: 1px solid #fca5a5;
+}
+
+.etymolt-bc-badge-unknown,
+.etymolt-bc-badge-error {
+	background: #e2e8f0;
+	color: #1e293b;
+	border: 1px solid #cbd5e1;
+}
+
+.etymolt-bc-card__name {
+	font-weight: 600;
+	font-size: 18px;
+	color: var(--etymolt-bc-fg);
+}
+
+.etymolt-bc-card__score {
+	margin-bottom: 16px;
+}
+
+.etymolt-bc-card__score-row {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	margin-bottom: 6px;
+}
+
+.etymolt-bc-card__score-label {
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--etymolt-bc-fg-muted);
+}
+
+.etymolt-bc-card__score-value {
+	font-size: 20px;
+	font-weight: 700;
+	color: var(--etymolt-bc-fg);
+}
+
+.etymolt-bc-card__score-max {
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--etymolt-bc-fg-muted);
+	margin-left: 2px;
+}
+
+.etymolt-bc-card__score-bar {
+	width: 100%;
+	height: 8px;
+	background: #f1f5f9;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+.etymolt-bc-card__score-fill {
+	height: 100%;
+	border-radius: 999px;
+	transition: width 200ms ease-out;
+}
+
+.etymolt-bc-fill-proceed {
+	background: #22c55e;
+}
+
+.etymolt-bc-fill-strategic {
+	background: #f59e0b;
+}
+
+.etymolt-bc-fill-abandon {
+	background: #ef4444;
+}
+
+.etymolt-bc-fill-unknown {
+	background: #94a3b8;
+}
+
+.etymolt-bc-card__score-explainer {
+	margin: 8px 0 0;
+	font-size: 13px;
+	color: var(--etymolt-bc-fg-muted);
+}
+
+.etymolt-bc-card__findings {
+	margin-bottom: 16px;
+}
+
+.etymolt-bc-card__findings-title {
+	margin: 0 0 6px;
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--etymolt-bc-fg-muted);
+}
+
+.etymolt-bc-card__findings-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.etymolt-bc-card__finding {
+	position: relative;
+	padding-left: 18px;
+	font-size: 14px;
+	color: var(--etymolt-bc-fg);
+	margin: 4px 0;
+}
+
+.etymolt-bc-card__finding::before {
+	content: "";
+	position: absolute;
+	left: 4px;
+	top: 9px;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: currentColor;
+	opacity: 0.55;
+}
+
+.etymolt-bc-card__signature {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	padding-top: 12px;
+	border-top: 1px solid var(--etymolt-bc-border);
+	font-size: 13px;
+	color: var(--etymolt-bc-fg-muted);
+}
+
+.etymolt-bc-card__sig-label {
+	font-weight: 600;
+	color: var(--etymolt-bc-fg);
+}
+
+.etymolt-bc-card__sig-kid {
+	font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas,
+		"Liberation Mono", "Courier New", monospace;
+	font-size: 12px;
+	background: #f8fafc;
+	border: 1px solid var(--etymolt-bc-border);
+	padding: 1px 6px;
+	border-radius: 4px;
+	color: var(--etymolt-bc-fg);
+	word-break: break-all;
+}
+
+.etymolt-bc-card__sig-verify {
+	margin-left: auto;
+	color: #2563eb;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.etymolt-bc-card__sig-verify:hover,
+.etymolt-bc-card__sig-verify:focus {
+	text-decoration: underline;
+}
+
+.etymolt-bc-card__disclaimer {
+	margin: 12px 0 0;
+	font-size: 12px;
+	color: var(--etymolt-bc-fg-muted);
+	font-style: italic;
+	line-height: 1.5;
+}
+
+.etymolt-bc-card__error-message {
+	margin: 0 0 8px;
+	font-size: 14px;
+	color: #7f1d1d;
+}
+
+/* Verdict-tinted top border for visual weight. */
+.etymolt-bc-verdict-proceed {
+	border-top: 3px solid #22c55e;
+}
+
+.etymolt-bc-verdict-strategic {
+	border-top: 3px solid #f59e0b;
+}
+
+.etymolt-bc-verdict-abandon {
+	border-top: 3px solid #ef4444;
+}
+
+.etymolt-bc-card--error {
+	border-top: 3px solid #94a3b8;
+}
